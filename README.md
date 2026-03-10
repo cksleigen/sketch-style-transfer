@@ -18,7 +18,11 @@ Sketch-to-image pipeline that preserves original composition via ControlNet Line
 
 ## Dataset
 - **Watercolor**: 100 images crawled from Wikimedia Commons (public domain)
+    - watercolor dataset example
+![dataset example watercolor](assets/dataset_example_watercolor.png)
 - **Illustration**: 100 images crawled from いらすとや (commercial use permitted)
+    - illustration dataset example
+![dataset example illustration](assets/dataset_example_illustration.png)
 - Auto-labeled with BLIP, structured with trigger words (`wc_style`, `il_style`)
 
 ## Training
